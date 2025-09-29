@@ -1,0 +1,5 @@
+{
+  "name": "Advanced Wave Simulator",
+  "description": "An interactive physics laboratory to explore the properties of waves. Adjust frequency, amplitude, and medium to visualize transverse and longitudinal waves, standing waves, and resonance. Includes a dynamic chart and audio representation.",
+  "requestFramePermissions": []
+}

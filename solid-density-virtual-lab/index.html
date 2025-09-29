@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solid Density Virtual Lab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // Prevents Flash of Un-themed Content (FOUC) for dark mode
+      if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    </script>
+    <style>
+      @keyframes spring-wobble {
+        0% { transform: scaleY(1); }
+        30% { transform: scaleY(1.05); }
+        60% { transform: scaleY(0.98); }
+        80% { transform: scaleY(1.02); }
+        100% { transform: scaleY(1); }
+      }
+      .spring-wobble {
+        transform-origin: top;
+        animation: spring-wobble 0.8s ease-in-out;
+      }
+      @keyframes result-pop-in {
+        0% { opacity: 0; transform: scale(0.9) translateY(10px); }
+        100% { opacity: 1; transform: scale(1) translateY(0); }
+      }
+      .result-pop-in {
+        animation: result-pop-in 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+      }
+      @keyframes fade-in {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      .fade-in {
+        animation: fade-in 0.5s 0.8s ease-out forwards; /* 0.8s delay */
+        opacity: 0;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-100 dark:bg-slate-900">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

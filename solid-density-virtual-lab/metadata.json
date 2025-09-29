@@ -1,0 +1,5 @@
+{
+  "name": "Solid Density Virtual Lab",
+  "description": "An interactive virtual laboratory to determine the density of solid objects by measuring their mass and volume using a spring balance and a measuring cylinder.",
+  "requestFramePermissions": []
+}

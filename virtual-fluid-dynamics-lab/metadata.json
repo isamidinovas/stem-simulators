@@ -1,0 +1,5 @@
+{
+  "name": "Virtual Fluid Dynamics Lab",
+  "description": "An interactive virtual laboratory to explore the principles of fluid pressure and hydrodynamics. Users can manipulate variables like liquid type, gravity, and tank fill level to observe changes in pressure, outflow velocity, and projectile range, all visualized in real-time.",
+  "requestFramePermissions": []
+}

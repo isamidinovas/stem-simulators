@@ -1,0 +1,5 @@
+{
+  "name": "Interactive Physics Lab: Work and Power of Electric Current",
+  "description": "An advanced virtual laboratory to explore the concepts of electrical work, power, and current. Features multiple load types (bulb, resistor, motor), series/parallel connections, real-time graphing of I-V and P-V characteristics, and energy consumption calculation over time.",
+  "requestFramePermissions": []
+}

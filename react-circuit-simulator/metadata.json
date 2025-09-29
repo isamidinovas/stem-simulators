@@ -1,0 +1,5 @@
+{
+  "name": "React Circuit Simulator",
+  "description": "An interactive electrical circuit simulator built with React, TypeScript, and Tailwind CSS. Users can drag and drop components, connect them with wires, and run a basic simulation based on Ohm's law.",
+  "requestFramePermissions": []
+}
